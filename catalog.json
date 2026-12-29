@@ -1,0 +1,80 @@
+{
+  "faculties": [
+    {
+      "id": "fst",
+      "name": "Synthetic Faculty of Engineering",
+      "departments": [
+        {
+          "id": "mi",
+          "name": "Synthetic Mathematics and Computing",
+          "years": [
+            {
+              "id": "l1",
+              "name": "Synthetic Year 1",
+              "semesters": [
+                {
+                  "id": "s1",
+                  "name": "Synthetic Semester 1",
+                  "modules": [
+                    {
+                      "id": "l1-mi-s1",
+                      "name": "Synthetic Algebra",
+                      "exams": [
+                        {
+                          "id": "stage-exam-a",
+                          "title": "Synthetic Exam Version A",
+                          "academicYear": "2024-2025",
+                          "category": "TD",
+                          "pdfUrl": "https://raw.githubusercontent.com/AbderrahmaneSAOUDI/exahub-data-staging/main/FST/MI/l1/s1/l1-mi-s1/stage-exam-a.pdf",
+                          "sizeKb": 2,
+                          "solutionUrl": "https://raw.githubusercontent.com/AbderrahmaneSAOUDI/exahub-data-staging/main/FST/MI/l1/s1/l1-mi-s1/stage-exam-a_solution.pdf",
+                          "solutionSizeKb": 1
+                        },
+                        {
+                          "id": "stage-exam-b",
+                          "title": "Synthetic Exam Version B",
+                          "academicYear": "2024-2025",
+                          "category": "Cours",
+                          "pdfUrl": "https://raw.githubusercontent.com/AbderrahmaneSAOUDI/exahub-data-staging/main/FST/MI/l1/s1/l1-mi-s1/stage-exam-b.pdf",
+                          "sizeKb": 1,
+                          "solutionUrl": "https://raw.githubusercontent.com/AbderrahmaneSAOUDI/exahub-data-staging/main/FST/MI/l1/s1/l1-mi-s1/stage-exam-b_solution.pdf",
+                          "solutionSizeKb": 1
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "l2",
+              "name": "Synthetic Year 2",
+              "semesters": [
+                {
+                  "id": "s2",
+                  "name": "Synthetic Semester 2",
+                  "modules": [
+                    {
+                      "id": "l2-mi-s2",
+                      "name": "Synthetic Systems",
+                      "exams": [
+                        {
+                          "id": "stage-exam-c",
+                          "title": "Synthetic Exam C",
+                          "academicYear": "2025-2026",
+                          "category": "TP",
+                          "pdfUrl": "https://raw.githubusercontent.com/AbderrahmaneSAOUDI/exahub-data-staging/main/FST/MI/l2/s2/l2-mi-s2/stage-exam-c.pdf",
+                          "sizeKb": 1
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

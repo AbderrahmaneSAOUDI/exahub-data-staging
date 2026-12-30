@@ -39,26 +39,6 @@
                           "sizeKb": 1,
                           "solutionUrl": "https://raw.githubusercontent.com/AbderrahmaneSAOUDI/exahub-data-staging/main/FST/MI/l1/s1/l1-mi-s1/stage-exam-b_solution.pdf",
                           "solutionSizeKb": 1
-                        },
-                        {
-                          "id": "l1-mi-s1-2025-2026-tp-document-85ba16af0787e154",
-                          "title": "تحليل رياضي أول",
-                          "academicYear": "2025-2026",
-                          "category": "TP",
-                          "pdfUrl": "https://raw.githubusercontent.com/AbderrahmaneSAOUDI/exahub-data-staging/main/FST/MI/l1/s1/l1-mi-s1/l1-mi-s1-2025-2026-tp-document-85ba16af0787e154.pdf",
-                          "sizeKb": 1,
-                          "solutionUrl": null,
-                          "solutionSizeKb": null
-                        },
-                        {
-                          "id": "l1-mi-s1-2025-2026-tp-document-98849323c070b9f3",
-                          "title": "جبر خطي ثاني",
-                          "academicYear": "2025-2026",
-                          "category": "TP",
-                          "pdfUrl": "https://raw.githubusercontent.com/AbderrahmaneSAOUDI/exahub-data-staging/main/FST/MI/l1/s1/l1-mi-s1/l1-mi-s1-2025-2026-tp-document-98849323c070b9f3.pdf",
-                          "sizeKb": 1,
-                          "solutionUrl": null,
-                          "solutionSizeKb": null
                         }
                       ]
                     }

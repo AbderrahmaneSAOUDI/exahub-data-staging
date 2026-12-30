@@ -39,26 +39,6 @@
                           "sizeKb": 1,
                           "solutionUrl": "https://raw.githubusercontent.com/AbderrahmaneSAOUDI/exahub-data-staging/main/FST/MI/l1/s1/l1-mi-s1/stage-exam-b_solution.pdf",
                           "solutionSizeKb": 1
-                        },
-                        {
-                          "id": "l1-mi-s1-2025-2026-td-p203-acceptance-exam-p203-1798628753978",
-                          "title": "P203 Acceptance Exam p203-1798628753978 Edited",
-                          "academicYear": "2025-2026",
-                          "category": "Cours",
-                          "pdfUrl": "https://raw.githubusercontent.com/AbderrahmaneSAOUDI/exahub-data-staging/main/FST/MI/l1/s1/l1-mi-s1/l1-mi-s1-2025-2026-td-p203-acceptance-exam-p203-1798628753978.pdf",
-                          "sizeKb": 3,
-                          "solutionUrl": null,
-                          "solutionSizeKb": null
-                        },
-                        {
-                          "id": "l1-mi-s1-2025-2026-tp-p203-1798628753978",
-                          "title": "اختبار تجريبي p203-1798628753978",
-                          "academicYear": "2025-2026",
-                          "category": "TP",
-                          "pdfUrl": "https://raw.githubusercontent.com/AbderrahmaneSAOUDI/exahub-data-staging/main/FST/MI/l1/s1/l1-mi-s1/l1-mi-s1-2025-2026-tp-p203-1798628753978.pdf",
-                          "sizeKb": 1,
-                          "solutionUrl": null,
-                          "solutionSizeKb": null
                         }
                       ]
                     }

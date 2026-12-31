@@ -39,6 +39,16 @@
                           "sizeKb": 1,
                           "solutionUrl": "https://raw.githubusercontent.com/AbderrahmaneSAOUDI/exahub-data-staging/main/FST/MI/l1/s1/l1-mi-s1/stage-exam-b_solution.pdf",
                           "solutionSizeKb": 1
+                        },
+                        {
+                          "id": "l1-mi-s1-2025-2026-cours-pilot-acceptance-20b4c65c",
+                          "title": "Pilot Acceptance 20b4c65c",
+                          "academicYear": "2025-2026",
+                          "category": "Cours",
+                          "pdfUrl": "https://raw.githubusercontent.com/AbderrahmaneSAOUDI/exahub-data-staging/main/FST/MI/l1/s1/l1-mi-s1/l1-mi-s1-2025-2026-cours-pilot-acceptance-20b4c65c.pdf",
+                          "sizeKb": 1,
+                          "solutionUrl": null,
+                          "solutionSizeKb": null
                         }
                       ]
                     }
